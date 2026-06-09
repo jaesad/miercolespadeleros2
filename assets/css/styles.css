@@ -1,0 +1,248 @@
+
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%; /* Ocupa todo el ancho */
+    min-height: 100vh; /* Asegura cubrir toda la pantalla */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra horizontalmente */
+    background-color: azure;
+}
+
+.contenedor {
+    width: 100%; /* Ajusta al ancho completo del viewport */
+    max-width: 768px; /* Limita el ancho máximo */
+    margin: 0 auto; /* Centra horizontalmente */
+    padding: 16px; /* Añade espacio interno */
+    box-sizing: border-box; /* Incluye padding en el ancho total */
+}
+
+.layout__header {
+    width: 100%; /* Ajustable para móviles */
+    max-width: 768px; /* Máximo ancho para pantallas grandes */
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    padding: 10px 20px;
+    background-color: rgb(54, 55, 56);
+}
+
+.header__logo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+.header__titulo {
+    font-size: 2rem;
+    text-align: center;
+    color: blue;
+    margin: 0 auto;
+    flex: 1; /* Ocupa espacio disponible */
+}
+
+.menu__toggle {
+    display: none; /* Por defecto oculto */
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+}
+
+.menu__horizontal {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style-type: none;
+}
+
+.menu__horizontal > li {
+    margin-right: 20px;
+}
+
+.menu__horizontal > li > a {
+    display: block;
+    padding: 15px 20px;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.menu__horizontal > li:hover {
+    opacity: 0.8;
+    transition: opacity 500ms;
+}
+
+.menu__vertical {
+    position: absolute;
+    display: none;
+    list-style: none;
+    width: 200px;
+    background-color: rgb(29, 46, 46);
+    border: 1px solid #ccc;
+    margin: 0;
+    padding: 0;
+}
+
+.menu__vertical.show{
+    display: block;
+}
+
+.menu__vertical li a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.Icono {
+    width: 30px;
+    height: 30px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.menu__horizontal li:hover .menu__vertical {
+    display: block;
+    z-index: 1000;
+}
+
+.menu__vertical li:hover {
+    background-color: rgb(85, 108, 211);
+}
+
+.layout__main {
+    width: 100%; /* Ajustable para móviles */
+    max-width: 768px; /* Limita el ancho máximo */
+    margin: 0 auto;
+    padding: 20px;
+    background-color: azure;
+    box-sizing: border-box;
+}
+
+.main__quienessomos {
+    padding: 10px;
+    background-color: #f4f4f4;
+    text-align: center;
+    width: 100%;
+    max-width: 768px;
+    margin: 0 auto;
+}
+
+.inicio__titulo {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: hotpink;
+}
+
+.inicio__parrafo {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    max-width: 768px;
+    margin: 0 auto;
+    padding: 0 10px;
+    text-align: justify;
+}
+
+.tarjetas{
+    max-width: 100%;
+    margin: 0 auto;    
+    justify-content: center;
+    align-items: center;   
+    box-sizing: border-box;
+}
+
+.tarjeta{
+    flex: 1 1 calc(50%-20%);
+    max-width: calc(50%-20%);
+    margin: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.tarjeta img{
+    width: 500px;
+    height: 500px;
+}
+
+.tarjeta h2{
+    font-size: 25px;
+    color: blue;
+}
+
+.tarjeta p{
+    font-size: 1rem;
+    color: black;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.galeria {
+    display: none;
+    text-align: center;
+}
+
+.galeria.show {
+    display: block;
+}
+
+.galeria__tarjetas {    
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.galeria__tarjeta {
+    width: calc(50% - 10px); /* Ajustamos el ancho de cada imagen para que haya dos columnas */
+    margin-bottom: 20px; /* Espacio debajo de cada imagen */
+}
+
+.galeria__tarjeta img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Media query para pantallas menores a 768px */
+@media (max-width: 768px) {
+    .layout__header {
+        flex-direction: column; /* Coloca los elementos del header en columna */
+        align-items: center;
+    }
+
+    .header__titulo {
+        font-size: 1.5rem;
+        margin: 10px 0;
+    }
+
+    .menu__horizontal {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .layout__main, .contenedor {
+        padding: 10px;
+    }
+
+    .inicio__parrafo {
+        font-size: 1rem;
+    }
+
+    /* Ajustar el tamaño de las tarjetas en móviles */
+    .tarjeta {
+        flex: 1 1 calc(100% - 20px); /* Asegura que las tarjetas ocupen todo el ancho en pantallas pequeñas */
+        max-width: 100%;
+    }
+
+    .galeria__tarjeta {
+        flex: 1 1 calc(50% - 20px);
+        max-width: calc(50% - 20px);
+    }
+}

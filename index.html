@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="/Padel/assets/imagenes/pala.png"
+      type="image/x-icon"
+    />
+    <title>Miercoles Padeleros</title>
+  </head>
+  <body>
+    <div class="contenedor">
+      <header class="layout__header">
+        <img class="header__logo" src="./assets/imagenes/photo.jpg" alt="" />
+        <h1 class="header__titulo">Miercoles Padeleros</h1>
+        <button class="menu__toggle" aria-label="Abrir menú">&#9776;</button>
+        <ul class="menu__horizontal">
+          <li><a href="#" id="quienes-somos">Quienes somos</a></li>
+          <li>
+            <a href="#" id="integrantes-tab">Integrantes</a>
+            <ul class="menu__vertical">
+              <li><a href="#" class="jugador__pitufo" data-jugador="pitufo"><img src="/assets/imagenes/pitufopastor.jpeg" class="Icono">Pitufo</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="nancy"><img src="/assets/imagenes/nancyBerenjena.jpeg" class="Icono">Nancy</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="barbie"><img src="/assets/imagenes/barbiGordita.jpeg" class="Icono">Barby</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="chalequito"><img src="/assets/imagenes/chalequitoLesionado.jpeg" class="Icono">Chalequito</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="bueli"><img src="/assets/imagenes/bueliLigon.jpeg" class="Icono">Bueli</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="magdalena"><img src="/assets/imagenes/magdalenaViajera.jpeg" class="Icono">Magdalena de limón</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="monaguillo"><img src="/assets/imagenes/moncho.jpeg" class="Icono">Monaguillo</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="caballito"><img src="/assets/imagenes/caballo.jpeg" class="Icono">Caballito desbocao</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="helicoptero"><img src="/assets/imagenes/helicoptero.jpeg" class="Icono">Helicoptero</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="roscones"><img src="/assets/imagenes/roscon.jpeg" class="Icono">Roscones</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="langui"><img src="/assets/imagenes/langui.png" class="Icono">Langui</a></li>
+              <li><a href="#" class="jugador__pitufo" data-jugador="playmovil"><img src="/assets/imagenes/playmovil.jpeg" class="Icono">Playmovil</a></li>              
+            </ul>
+          </li>        
+          
+          <li><a href="#" id="fotosMenu">Fotos</a></li>
+        </ul>
+      </header>
+
+      <main class="layout__main">
+
+        <section class="main__quienessomos">
+
+          <h2 class="inicio__titulo">Quienes Somos y mas</h2>
+          <p class="inicio__parrafo">
+            Somos un grupo que se junta los miércoles por la tarde y los sábados por la mañana para darle caña al pádel. Da igual cómo haya ido la semana o el día de locos que llevemos encima; la pista es nuestro momento para desconectar, echarnos unas risas y picarnos un poco jugando.
+
+            Lo mejor viene después. En cuanto terminamos de sudar la camiseta, nos vamos de cabeza a cenar o a desayunar, según toque. Esos postpartidos son sagrados: ahí arreglamos el mundo, nos contamos los cotilleos de la semana y nos partimos de risa en cualquier bar o en casa de alguno.
+
+            Cada uno es de su padre y de su madre, pero en la pista nos compenetramos de lujo. Nos da igual quién juegue mejor o peor, aquí venimos a disfrutar. Aunque haya piques sanos en los partidos, el buen rollo y el apoyo mutuo no faltan nunca. Al final, el pádel es solo la excusa perfecta para seguir sumando momentos juntos y mantener al rebaño unido.
+          </p>
+        </section>
+        
+        <section class="tarjetas">
+          
+          <div id="pitufo" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/pitufopastor.jpeg" alt="Pitufo" />
+            <h2>Pitufo</h2>
+            <p>Mi trabajo los sábados es pastorear a esta banda y organizar el lío. Lo doy todo para que todo salga perfecto, pero tengo un límite: mientras todo fluya, soy un santo. Como me toquen las pelotas, se acabó el pastor y empieza el espectáculo.</p>
+          </div>
+          <div id="nancy" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/nancyBerenjena.jpeg" alt="Nancy" />
+            <h2>Nancy</h2>
+            <p>Nancy despliega un juego técnico muy preciso... salvo en la derecha, donde se inventa unas piruetas que ni en el Circo del Sol. Eso sí, lo que realmente le hace hervir la sangre —y pasar directamente a ese tono berenjena que tanto nos gusta— es que le tiren un globo; ahí es cuando el verdadero show está garantizado.</p>
+          </div>
+          <div id="barbie" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/barbiGordita.jpeg" alt="Barby" />
+            <h2>Barby</h2>
+            <p>Barby es la definición de peligro en un radio de dos metros. No será el que más kilómetros recorra en la pista, pero tiene un planazo que va directo al cuerpo con una mala leche increíble. Si ves que levanta la pala, prepárate para esquivar, porque su puntería humana es mejor que su carrera. </p>
+          </div>
+          <div id="chalequito" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/chalequitoLesionado.jpeg" alt="Chalequito" />
+            <h2>Chalequito</h2>
+            <p>Definir a Chalequito es imposible. Su estilo es puro caos: se mueve sin sentido y el sonido de sus golpes es más bien un ruido metálico preocupante. Su objetivo vital es lograr sacar 3 o 4 bolas fuera de la pista y, si falla, siempre tira de su mejor repertorio: el parte médico en directo. Da igual el set, siempre le duele el codo o está al borde del colapso físico.</p>
+          </div>
+          <div id="bueli" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/bueliLigon.jpeg" alt="Bueli" />
+            <h2>Bueli</h2>
+            <p>Bueli ha pasado del pádel al retiro dorado. Tras un año lesionado, el pádel ya es historia para él; ahora su estrategia no es el globo, sino buscar el mejor restaurante de la zona. Se ha integrado en una pandilla de abuelitos con los que ensaya teatro y baile, eso sí, siempre con el estómago lleno. Lo de la valla ya no le preocupa, ahora lo suyo es llevar el ritmo en la pista de baile. </p>
+          </div>
+          <div id="magdalena" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/magdalenaViajera.jpeg" alt="Magdalena de limón" />
+            <h2>Magdalena de limón</h2>
+            <p>El repertorio de Magdalena no tiene término medio: o te hace un globo, o un estacazo, o se marca una dejada en su propia red. Eso sí, lo que realmente impresiona es cómo mantiene la calma mientras su compañero acaba necesitando terapia intensiva después del set. Echamos de menos a este 'cabeza loca' desde que se fue a Alicante, así que ahora me toca viajar para sufrir sus genialidades en persona.</p>
+          </div>
+          <div id="monaguillo" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/moncho.jpeg" alt="Monaguillo" />
+            <h2>Monaguillo</h2>
+            <p>Monaguillo tiene un estilo suicida: se las juega todas a la desesperada. Aunque su revés es brillante, el control de dirección no es lo suyo y solemos ver más valla que pista. Pero ahí está su secreto: tiene a Dios de su parte. Cualquier bola que toca la cinta acaba entrando, siempre. Lo malo es que su devoción es tal que, cuando dan las 12:00, nos deja tirados en la pista; le espera el cura y ahí sí que no hay pádel que valga.</p>
+          </div>
+          <div id="caballito" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/caballo.jpeg" alt="Caballito desbocado" />
+            <h2>Caballito desbocado</h2>
+            <p>Caballito desbocado es nuestro defensor nato: corre por la pista relinchando y defendiendo todo lo que puede. Eso sí, no le busques el drive, porque el suyo es un experimento usando el revés de la pala. Es un buen fichaje, aunque cargar con la cruz de ser del Atleti le hace sufrir en cada partido más de lo normal.</p>
+          </div>
+          <div id="helicoptero" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/helicoptero.jpeg" alt="Helicoptero" />
+            <h2>Helicoptero</h2>
+            <p>Helicóptero es nuestro muro defensivo, pero lo que realmente le hace único es su saque: se mueve de lado a lado como si tuviera aspas y nunca sabes por dónde te va a salir la bola. Ahora mismo lo tenemos en el hangar, lesionado con epicondilitis, aunque la verdad es que su miedo irracional a las agujas del fisio le está impidiendo volver a despegar. ¡Más que una lesión, es un pulso entre su codo y su pánico a las jeringuillas!</p>
+          </div>
+          <div id="roscones" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/roscon.jpeg" alt="Roscones" />
+            <h2>Roscones</h2>
+            <p>Roscones es un estratega del fondo: su miedo a la red es total, así que prefiere quedarse atrás refugiado, jugando con sus figuritas imaginarias mientras el resto nos pegamos en la red. Su especialidad son los globos, una técnica que domina con precisión quirúrgica, sobre todo porque sabe perfectamente cómo tocarle las narices a Nancy y conseguir que se ponga de ese tono berenjena tan característico. ¡Es el terror de los que quieren subir a atacar!</p>
+          </div>
+          <div id="langui" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/langui.png" alt="Langui" />
+            <h2>Langui</h2>
+            <p>Langui es un fenómeno: llega a todas las bolas desafiando la física con sus piernas curvadas sobre la silla, y su drive es puro arte abstracto. Tiene un efecto tan extremo que parece que se le rompe la muñeca y se le estiran los dedos en cada impacto. Eso sí, lo mejor es cuando aparece los sábados con resaca; ahí es donde ocurre la magia y sus pies literalmente vuelan por la pista, haciendo que su juego sea totalmente imprevisible.</p>
+          </div>
+          <div id="playmovil" class="tarjeta" style="display: none;">
+            <img src="/assets/imagenes/playmovil.jpeg" alt="Playmóvil" />
+            <h2>Playmóvil</h2>
+            <p>Playmobil es nuestro ninja particular: se desliza por la pista sin hacer ruido... o eso cree él, porque en realidad no se calla ni debajo del agua y nos tiene a todos la cabeza loca. A pesar de ser una auténtica fuerza de la naturaleza, tiene el juego más fino y 'delicado' del grupo. Le encanta deleitarnos con dejaditas imposibles que siempre terminan rozando la valla, sacándonos de quicio cada vez que toca bola. ¡Es un espectáculo de contrastes!</p>
+          </div>
+        </section>
+        <section class="galeria" id="galeria">
+          <h3>Galeria de Fotos</h3>
+          <div class="galeria__tarjetas">
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/santi.JPG" alt="Imagen 1">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/juanillo4.JPG" alt="Imagen 2">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/diego.JPG" alt="Imagen 3">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/javier.JPG" alt="Imagen 4">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/juan.jpg" alt="Imagen 5">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/juanillo.jpeg" alt="Imagen 6">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/diego3.jpeg" alt="Imagen 7">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/javier3.JPG" alt="Imagen 8">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/juan2.JPG" alt="Imagen 9">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/santi2.jpeg" alt="Imagen 10">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/diego4.JPG" alt="Imagen 11">
+            </div>
+            <div class="galeria__tarjeta">
+              <img src="/assets/imagenes/santi3.JPG" alt="Imagen 12">
+            </div>
+          </div>
+        </section>
+      </main>
+      
+      <script>
+        // Código para manejar el menú hamburguesa
+        const toggleButton = document.querySelector('.menu__toggle');
+        const menu = document.querySelector('.menu__horizontal');
+        
+        toggleButton.addEventListener('click', () => {
+          menu.classList.toggle('show');
+        });
+      
+        // Código para mostrar la tarjeta del jugador seleccionado
+        const jugadores = document.querySelectorAll('.jugador__pitufo');
+        const tarjetasSection = document.querySelector('.tarjetas');
+        const quienesSomosSection = document.querySelector('.main__quienessomos');
+        const quienesSomosLink = document.getElementById('quienes-somos');
+        const integrantesTab = document.getElementById('integrantes-tab');
+        const menuVertical = document.querySelector('.menu__vertical');
+        
+        // Código para mostrar el menú vertical al hacer clic en "Integrantes"
+        integrantesTab.addEventListener('click', (event) => {
+          event.preventDefault(); // Evitar la navegación      
+          
+          // Opcional: Ocultar la sección "Quienes somos" y las tarjetas si están visibles
+          quienesSomosSection.style.display = 'none';
+          tarjetasSection.style.display = 'none';
+          galeriaSection.style.display = 'none';
+          // Mostrar el menú vertical
+          menuVertical.style.display = 'block';
+        });        
+
+        // Código para gestionar la galería de fotos
+        const fotosLink = document.getElementById('fotosMenu');
+        const galeriaSection = document.getElementById('galeria');  // Galería de fotos
+        
+        // Código para manejar el clic en cada jugador
+        jugadores.forEach(jugador => {
+          jugador.addEventListener('click', (event) => {
+            event.preventDefault(); // Evitar que el enlace navegue
+            
+            // Ocultar la sección de "Quienes somos"
+            quienesSomosSection.style.display = 'none';
+
+            // Ocultar el menú vertical
+            menuVertical.style.display = 'none';
+
+            // Ocultar la galería de fotos si estaba visible
+            galeriaSection.style.display = 'none';
+            
+            // Mostrar las tarjetas
+            tarjetasSection.style.display = 'block';
+            
+            // Mostrar solo la tarjeta del jugador seleccionado
+            const jugadorSeleccionado = event.target.getAttribute('data-jugador');
+            document.querySelectorAll('.tarjeta').forEach(tarjeta => {
+              if (tarjeta.id === jugadorSeleccionado) {
+                tarjeta.style.display = 'block';
+              } else {
+                tarjeta.style.display = 'none';
+              }
+            });
+          });
+        });
+
+        // Código para volver a mostrar la sección "Quienes somos"
+        quienesSomosLink.addEventListener('click', (event) => {
+          event.preventDefault(); // Evitar la navegación
+          // Mostrar la sección "Quienes somos"
+          quienesSomosSection.style.display = 'block';
+          // Ocultar las tarjetas
+          tarjetasSection.style.display = 'none';
+          // Ocultar la galería
+          galeriaSection.style.display = 'none';
+
+        });
+
+        // Código para mostrar/ocultar la galería de fotos
+        fotosLink.addEventListener('click', function() {
+          // Ocultar otras secciones
+          quienesSomosSection.style.display = 'none';
+          tarjetasSection.style.display = 'none';
+          // Mostrar u ocultar la galería
+          if (galeriaSection.style.display === 'none' || galeriaSection.style.display === '') {
+            galeriaSection.style.display = 'block';
+          } else {
+            galeriaSection.style.display = 'none';
+          }
+        });
+      </script>
+    </div>    
+  </body>
+</html>
